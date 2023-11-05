@@ -1,0 +1,39 @@
+1.
+```sh
+    *    
+   ***   
+  *****  
+ ******* 
+*********
+```
+SC:
+```
+LOOP n - 1 to 0 as r:
+  LOOP 0 to n * 2 - 1 as c:
+    if (n * 2 - 1) - r - 1 < c:
+      print " "
+    elif c >= r:
+      print "*"
+    else:
+      print " "
+```
+
+2.
+```sh
+*********
+ ******* 
+  *****  
+   ***   
+    *
+```
+SC:
+```
+LOOP 0 to n - 1:
+  LOOP 0 to n * 2 - 1:
+    if (n * 2 - 1) - r - 1 < c:
+      print " "
+    elif c >= r:
+      print "*"
+    else:
+      print " "    
+```
