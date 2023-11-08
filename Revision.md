@@ -39,3 +39,8 @@ LOOP 0 to n - 1 as r:
     else:
       print " "    
 ```
+
+## Sorting
+
+## Array
+1. Move all Zeros to the end of the array
