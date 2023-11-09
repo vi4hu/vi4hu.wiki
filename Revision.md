@@ -43,10 +43,7 @@ LOOP 0 to n - 1 as r:
 ## Math
 
 1. Find the number that appears once, and the other numbers twice
-
-XOR properties
-- XOR of two same numbers is always 0 i.e. a ^ a = 0. ←Property 1.
-- XOR of a number with 0 will result in the number itself i.e. 0 ^ a = a.  ←Property 2
+> [XOR](maths#xor)
 ```
 Assume the given array is: [4,1,2,1,2]
 XOR of all elements = 4^1^2^1^2
