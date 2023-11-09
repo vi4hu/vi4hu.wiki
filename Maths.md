@@ -8,3 +8,10 @@
 - Given the lengths of two sides of a triangle and the angle between them, find the length of the third side. (Solution: Use the law of cosines to calculate the length.)
 
       c^2 = a^2 + b^2 - 2ab cos(C)
+
+
+
+### XOR
+**Properties**
+- XOR of two same numbers is always 0 i.e. a ^ a = 0. ←Property 1.
+- XOR of a number with 0 will result in the number itself i.e. 0 ^ a = a.  ←Property 2
