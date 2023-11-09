@@ -51,6 +51,13 @@ XOR of all elements = 4^1^2^1^2
       = 4 ^ 0 ^ 0 = 4^0 = 4
 Hence, 4 is the single element in the array.
 ```
+2. Count digits in a number
+> [Logn](maths#logn)
+```
+n = 12345
+log10(12345) = 4.091
+Integral part of 4.091 is 4 and 4 + 1 =  5 which is also the number of digits in 12345  
+```
 ## Sorting
 
 ## Array
