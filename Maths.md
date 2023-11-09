@@ -9,7 +9,8 @@
 
       c^2 = a^2 + b^2 - 2ab cos(C)
 
-
+### Logn
+- Use logarithm base 10 to count the number of digits. As the number of digits in an integer = the upper bound of log10(n).
 
 ### XOR
 **Properties**
