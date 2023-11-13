@@ -6,3 +6,7 @@ Welcome to the vi4hu wiki!
 3. [Array](revision#array)
 4. [BS](revision#binarysearch)
 5. [String](revision#string)
+
+
+## Preperation
+- [SDE journey](https://leetcode.com/discuss/career/216554/From-0-to-clearing-UberAppleAmazonLinkedInGoogle)
