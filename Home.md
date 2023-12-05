@@ -5,7 +5,7 @@ Welcome to the vi4hu wiki!
 - [CSE Subjects]()
 - [python]()
 - [Go]()
-- [Linux]()
+- [Linux](https://gist.github.com/vi4hu/40ac53acade645e59e4c1725f4a34ed5)
 - [DBMS/POSTGRES]()
 - [Django]()
 - [DevOps]()
