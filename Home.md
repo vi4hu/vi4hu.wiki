@@ -4,7 +4,7 @@ Welcome to the vi4hu wiki!
 ## Backend Revision
 - [CSE Subjects]()
 - [python]()
-- [Go]()
+- [Go](https://gist.github.com/vi4hu/e86106ad8b2ff5135aa4c7e16c091d10)
 - [Linux](https://gist.github.com/vi4hu/40ac53acade645e59e4c1725f4a34ed5)
 - [DBMS/POSTGRES]()
 - [Django]()
