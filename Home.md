@@ -8,6 +8,7 @@ Welcome to the vi4hu wiki!
 - [Linux]()
 - [DBMS/POSTGRES]()
 - [Django]()
+- [DevOps]()
 
 ## DSA Revision
 1. [Pattern](revision#patterns)
