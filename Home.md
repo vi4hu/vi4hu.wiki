@@ -1,6 +1,15 @@
 Welcome to the vi4hu wiki!
 
-## Revision:
+# Revision:
+## Backend Revision
+- [CSE Subjects]()
+- [python]()
+- [Go]()
+- [Linux]()
+- [DBMS/POSTGRES]()
+- [Django]()
+
+## DSA Revision
 1. [Pattern](revision#patterns)
 2. [Sorting](revision#sorting)
 3. [Array](revision#array)
