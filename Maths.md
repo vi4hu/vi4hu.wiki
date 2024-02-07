@@ -16,3 +16,11 @@
 **Properties**
 - XOR of two same numbers is always 0 i.e. a ^ a = 0. ←Property 1.
 - XOR of a number with 0 will result in the number itself i.e. 0 ^ a = a.  ←Property 2
+
+### GCD
+```
+GCD(a, b):
+  if b == a:
+    return a;
+  return GCD(b, a%b)
+```
